@@ -15,13 +15,8 @@ const FOOTERLINKS: Link[] = [
 
 const AppLayout = ({children, mainClass}: {children: ReactNode; mainClass?: string}) => (
     <>
-        {/* Header */}
-        <HorizontalHeader
-            logo={logo}
-            links={APP_LINKS}
-        />
         {/* Main Child */}
-        <main className={`flex flex-col items-center flex-1 w-full max-w-5xl justify-self-center ${mainClass}`}>
+        <main className={`flex flex-col items-center flex-1 w-full h-full justify-self-center ${mainClass}`}>
             {/* <ErrorBoundary componentName='Column Layout - Main'> */}
                 {children}
             {/* </ErrorBoundary> */}

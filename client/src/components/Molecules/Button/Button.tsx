@@ -33,7 +33,7 @@ const Base = ({ onClick, onClickAsync, isLoading, children, disabled, className,
 
 // Classes
 export const primaryClasses =
-    'bg-brand-500 hover:bg-brand-600 hover:border-brand-600 focus:ring-brand-300 text-white'
+    'bg-brand-500 hover:bg-brand-600 hover:border-brand-600 focus:ring-brand-300 text-white rounded-lg'
 
 // Variants
 function Primary(props: ButtonProps) {
